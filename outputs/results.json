@@ -1,0 +1,784 @@
+{
+  "status": "PASS",
+  "seed": 42,
+  "numerical_checks_passed": 27,
+  "python": "3.12.14",
+  "versions": {
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  },
+  "results": {
+    "linear": {
+      "transformations": {
+        "rotation_90": {
+          "matrix": [
+            [
+              0,
+              -1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "point_index": 25,
+          "before": [
+            0.0,
+            1.0
+          ],
+          "after": [
+            -1.0,
+            0.0
+          ],
+          "determinant": 1.0,
+          "area_ratio": 1.0,
+          "relative_error": 0.0,
+          "within_one_percent": true
+        },
+        "scaling": {
+          "matrix": [
+            [
+              2.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.5
+            ]
+          ],
+          "point_index": 0,
+          "before": [
+            1.0,
+            0.0
+          ],
+          "after": [
+            2.0,
+            0.0
+          ],
+          "determinant": 1.0,
+          "area_ratio": 1.0,
+          "relative_error": 0.0,
+          "within_one_percent": true
+        },
+        "shear": {
+          "matrix": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          "point_index": 25,
+          "before": [
+            0.0,
+            1.0
+          ],
+          "after": [
+            1.0,
+            1.0
+          ],
+          "determinant": 1.0,
+          "area_ratio": 1.0000000000000027,
+          "relative_error": 2.6645352591003757e-15,
+          "within_one_percent": true
+        },
+        "rotation": {
+          "matrix": [
+            [
+              0.7071067811865476,
+              -0.7071067811865475
+            ],
+            [
+              0.7071067811865475,
+              0.7071067811865476
+            ]
+          ],
+          "point_index": 25,
+          "before": [
+            0.0,
+            1.0
+          ],
+          "after": [
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "determinant": 1.0,
+          "area_ratio": 0.9999999999999999,
+          "relative_error": 1.1102230246251565e-16,
+          "within_one_percent": true
+        },
+        "scaling_top": {
+          "matrix": [
+            [
+              2.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.5
+            ]
+          ],
+          "point_index": 25,
+          "before": [
+            0.0,
+            1.0
+          ],
+          "after": [
+            0.0,
+            0.5
+          ],
+          "determinant": 1.0,
+          "area_ratio": 1.0,
+          "relative_error": 0.0,
+          "within_one_percent": true
+        },
+        "shear_0_8": {
+          "matrix": [
+            [
+              1.0,
+              0.8
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          "point_index": 25,
+          "before": [
+            0.0,
+            1.0
+          ],
+          "after": [
+            0.8,
+            1.0
+          ],
+          "determinant": 1.0,
+          "area_ratio": 0.999999999999997,
+          "relative_error": 2.9976021664879227e-15,
+          "within_one_percent": true
+        }
+      },
+      "power_iteration_integer": {
+        "matrix": [
+          [
+            2.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.5
+          ]
+        ],
+        "vector": [
+          1,
+          0
+        ],
+        "transformed": [
+          2.0,
+          0.0
+        ],
+        "eigenvalue": 2.0
+      },
+      "svd_integer": {
+        "image": [
+          [
+            8,
+            0
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "rank_1": [
+          [
+            8.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "rank_2": [
+          [
+            8.0,
+            0.0
+          ],
+          [
+            0.0,
+            4.0
+          ]
+        ]
+      },
+      "power_iteration": {
+        "matrix": [
+          [
+            4.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "eigenvalue": 4.618033988749895,
+        "eigenvector": [
+          0.8506508082738572,
+          0.5257311122456358
+        ],
+        "iterations": 32,
+        "reference_eigenvalue": 4.618033988749895,
+        "reference_eigenvector": [
+          0.8506508083520399,
+          0.5257311121191335
+        ],
+        "relative_error": 0.0,
+        "residual_norm": 3.3253118157308667e-10,
+        "within_five_percent": true
+      },
+      "svd": {
+        "image_shape": [
+          256,
+          256
+        ],
+        "original_scalars": 65536,
+        "max_rank": 256,
+        "factor_dtype": "float64",
+        "original_float64_bytes": 524288,
+        "public_api_compact_factors": true,
+        "reconstructions": {
+          "10": {
+            "k": 10,
+            "mse": 0.005060775912005969,
+            "max_absolute_error": 0.5901454238907388,
+            "stored_scalars": 5130,
+            "scalar_ratio": 0.078277587890625,
+            "factor_bytes": 41040
+          },
+          "50": {
+            "k": 50,
+            "mse": 0.000676670421385279,
+            "max_absolute_error": 0.2724579367400801,
+            "stored_scalars": 25650,
+            "scalar_ratio": 0.391387939453125,
+            "factor_bytes": 205200
+          },
+          "100": {
+            "k": 100,
+            "mse": 0.00012709692942068027,
+            "max_absolute_error": 0.13410409630881326,
+            "stored_scalars": 51300,
+            "scalar_ratio": 0.78277587890625,
+            "factor_bytes": 410400
+          }
+        }
+      },
+      "svd_reference": {
+        "image_shape": [
+          64,
+          64
+        ],
+        "original_scalars": 4096,
+        "max_rank": 64,
+        "factor_dtype": "float64",
+        "original_float64_bytes": 32768,
+        "public_api_compact_factors": true,
+        "reconstructions": {
+          "10": {
+            "k": 10,
+            "mse": 0.002188587615671384,
+            "max_absolute_error": 0.31191278119738114,
+            "stored_scalars": 1290,
+            "scalar_ratio": 0.31494140625,
+            "factor_bytes": 10320
+          },
+          "50": {
+            "k": 50,
+            "mse": 1.4769019427929641e-06,
+            "max_absolute_error": 0.008549182503862385,
+            "stored_scalars": 6450,
+            "scalar_ratio": 1.57470703125,
+            "factor_bytes": 51600
+          },
+          "64": {
+            "k": 64,
+            "mse": 1.4863885618778365e-30,
+            "max_absolute_error": 4.773959005888173e-15,
+            "stored_scalars": 8256,
+            "scalar_ratio": 2.015625,
+            "factor_bytes": 66048
+          }
+        }
+      },
+      "checks": {
+        "rotation_area_within_one_percent": true,
+        "scaling_area_within_one_percent": true,
+        "shear_area_within_one_percent": true,
+        "power_iteration_within_five_percent": true,
+        "svd_mse_decreases_with_k": true,
+        "svd_reference_full_rank_restores": true,
+        "svd_public_api_owns_compact_memory": true
+      },
+      "figures": [
+        "01_matrix_transforms.png",
+        "02_svd_compression.png"
+      ]
+    },
+    "calculus": {
+      "integer_difference": {
+        "x": 3,
+        "h": 1,
+        "left_x": 2,
+        "right_x": 4,
+        "left_height": 4,
+        "right_height": 16,
+        "derivative": 6.0
+      },
+      "integer_gradient": {
+        "point": [
+          1,
+          2
+        ],
+        "vector": [
+          2.0,
+          4.0
+        ],
+        "tip": [
+          3.0,
+          6.0
+        ],
+        "tangent": [
+          -2,
+          1
+        ],
+        "dot_product": 0.0
+      },
+      "numerical_derivative": 6.000000000039306,
+      "analytic_derivative": 6,
+      "derivative_absolute_error": 3.930633596382904e-11,
+      "derivative_tolerance": 0.0001,
+      "gradient_tangent_max_abs_cosine": 0.0,
+      "checks": {
+        "central_difference_within_1e_4": true,
+        "gradient_perpendicular_to_contour": true
+      },
+      "figures": [
+        "03_gradient_field.png"
+      ]
+    },
+    "backprop": {
+      "y_true": 1.0,
+      "zero_input_example": {
+        "second_input": 0,
+        "contributions": [
+          0,
+          0
+        ],
+        "gradients": [
+          0,
+          0
+        ],
+        "loss_change": 0.0
+      },
+      "one_weight_example": {
+        "before": 0.5,
+        "after": 0.51,
+        "loss_after": 0.43310993545846743
+      },
+      "forward": {
+        "z1": [
+          0.1,
+          0.3
+        ],
+        "a1": [
+          0.52497918747894,
+          0.574442516811659
+        ],
+        "z2": 0.6071551038264654,
+        "y_pred": 0.6472915699946178,
+        "loss": 0.43495843685146063
+      },
+      "backward": {
+        "d_y_pred": -1.5448988467566709,
+        "d_z2": -0.3527084300053822,
+        "d_W2": [
+          -0.18516458500119815,
+          -0.20261071823298063
+        ],
+        "d_a1": [
+          -0.1763542150026911,
+          -0.2116250580032293
+        ],
+        "d_z1": [
+          -0.04397851580869701,
+          -0.051733504390925604
+        ],
+        "d_W1": [
+          [
+            -0.04397851580869701,
+            -0.0
+          ],
+          [
+            -0.051733504390925604,
+            -0.0
+          ]
+        ],
+        "d_b1": [
+          -0.04397851580869701,
+          -0.051733504390925604
+        ],
+        "d_b2": -0.3527084300053822
+      },
+      "shapes": {
+        "z1": [
+          2
+        ],
+        "a1": [
+          2
+        ],
+        "z2": [],
+        "y_pred": [],
+        "loss": [],
+        "d_y_pred": [],
+        "d_z2": [],
+        "d_W2": [
+          2
+        ],
+        "d_a1": [
+          2
+        ],
+        "d_z1": [
+          2
+        ],
+        "d_W1": [
+          2,
+          2
+        ],
+        "d_b1": [
+          2
+        ],
+        "d_b2": []
+      },
+      "manual_agreement_4dp": true,
+      "manual_checks": {
+        "z1": true,
+        "a1": true,
+        "z2": true,
+        "y_pred": true,
+        "loss": true,
+        "d_y_pred": true,
+        "d_z2": true,
+        "d_W2": true,
+        "d_a1": true,
+        "d_z1": true,
+        "d_W1": true,
+        "d_b1": true,
+        "d_b2": true
+      },
+      "gradcheck_max_abs_error": 3.695856121144203e-12,
+      "gradcheck_errors": {
+        "W1": 3.695856121144203e-12,
+        "b1": 3.695856121144203e-12,
+        "W2": 3.2595592891482283e-12,
+        "b2": 1.6270873537393982e-12
+      },
+      "checks": {
+        "all_shapes_match": true,
+        "manual_agreement_4dp": true,
+        "all_parameter_gradients_pass": true
+      }
+    },
+    "optimizer": {
+      "checks": {
+        "gd_circle_radius_under_0_1": true,
+        "gd_matches_closed_form": true,
+        "lr_0_5_reaches_origin": true,
+        "lr_1_0_oscillates": true,
+        "lr_1_1_diverges": true,
+        "lr_2_triples_distance_each_step": true,
+        "momentum_ellipse_lower_final_loss": true,
+        "momentum_ellipse_radius_under_0_1": true,
+        "beta_zero_matches_gd": true
+      },
+      "learning_rates": {
+        "0.1": {
+          "final_point": [
+            0.057646075230342354,
+            0.057646075230342354
+          ],
+          "final_radius": 0.0815238614083299,
+          "final_loss": 0.006646139978924581,
+          "first_entry_step": 20,
+          "sustained_step": 20,
+          "within_radius": true,
+          "multiplier": 0.8,
+          "first_step_point": [
+            4.0,
+            4.0
+          ]
+        },
+        "0.5": {
+          "final_point": [
+            0.0,
+            0.0
+          ],
+          "final_radius": 0.0,
+          "final_loss": 0.0,
+          "first_entry_step": 1,
+          "sustained_step": 1,
+          "within_radius": true,
+          "multiplier": 0.0,
+          "first_step_point": [
+            0.0,
+            0.0
+          ],
+          "reaches_origin_in_one_step": true
+        },
+        "1.0": {
+          "final_point": [
+            5.0,
+            5.0
+          ],
+          "final_radius": 7.0710678118654755,
+          "final_loss": 50.0,
+          "first_entry_step": null,
+          "sustained_step": null,
+          "within_radius": false,
+          "multiplier": -1.0,
+          "first_step_point": [
+            -5.0,
+            -5.0
+          ],
+          "alternates_without_decay": true
+        },
+        "2.0": {
+          "final_point": [
+            17433922005.0,
+            17433922005.0
+          ],
+          "final_radius": 24655288944.82574,
+          "final_loss": 6.078832729528465e+20,
+          "first_entry_step": null,
+          "sustained_step": null,
+          "within_radius": false,
+          "multiplier": -3.0,
+          "first_step_point": [
+            -15.0,
+            -15.0
+          ],
+          "first_three_points": [
+            [
+              5.0,
+              5.0
+            ],
+            [
+              -15.0,
+              -15.0
+            ],
+            [
+              45.0,
+              45.0
+            ]
+          ],
+          "triples_each_step": true
+        },
+        "1.1": {
+          "final_point": [
+            191.68799962237426,
+            191.68799962237426
+          ],
+          "final_radius": 271.0877688101304,
+          "final_loss": 73488.57839845472,
+          "first_entry_step": null,
+          "sustained_step": null,
+          "within_radius": false,
+          "multiplier": -1.2000000000000002,
+          "first_step_point": [
+            -6.0,
+            -6.0
+          ]
+        }
+      },
+      "circle": {
+        "lr": 0.1,
+        "beta": 0.9,
+        "steps": 100,
+        "initial_point": [
+          5.0,
+          5.0
+        ],
+        "first_step": {
+          "start": [
+            5.0,
+            5.0
+          ],
+          "gradient": [
+            10.0,
+            10.0
+          ],
+          "move": [
+            -1.0,
+            -1.0
+          ],
+          "end": [
+            4.0,
+            4.0
+          ],
+          "loss_before": 50.0,
+          "loss_after": 32.0
+        },
+        "gd": {
+          "final_point": [
+            1.0185179881672439e-09,
+            1.0185179881672439e-09
+          ],
+          "final_radius": 1.4404019523870759e-09,
+          "final_loss": 2.0747577844404998e-18,
+          "first_entry_step": 20,
+          "sustained_step": 20,
+          "within_radius": true
+        },
+        "momentum": {
+          "final_point": [
+            -0.01425705560591328,
+            -0.01425705560591328
+          ],
+          "final_radius": 0.020162521397389926,
+          "final_loss": 0.0004065272691002066,
+          "first_entry_step": 10,
+          "sustained_step": 77,
+          "within_radius": true
+        }
+      },
+      "ellipse": {
+        "lr": 0.099,
+        "beta": 0.9,
+        "steps": 100,
+        "initial_point": [
+          5.0,
+          5.0
+        ],
+        "gd": {
+          "final_point": [
+            1.3073950392393041e-09,
+            0.6630977794737734
+          ],
+          "final_radius": 0.6630977794737734,
+          "final_loss": 4.396986651430489,
+          "first_entry_step": null,
+          "sustained_step": null,
+          "within_radius": false
+        },
+        "momentum": {
+          "final_point": [
+            -0.008699604602187898,
+            0.010255280206658335
+          ],
+          "final_radius": 0.013448192902821073,
+          "final_loss": 0.001127390841405191,
+          "first_entry_step": 65,
+          "sustained_step": 82,
+          "within_radius": true
+        },
+        "final_loss_reduction_factor": 3900.144022768574
+      },
+      "beta_zero_matches_gd": true,
+      "gd_circle_stability": "0 < lr < 1; lr=1 oscillates; lr>1 diverges",
+      "gd_ellipse_stability": "0 < lr < 0.1",
+      "interpretation": "원형 함수에서는 GD가 안정적으로 더 빨리 수렴합니다. 타원형 함수의 동일 lr=0.099, 100회 조건에서는 Momentum의 최종 오차가 작습니다. Momentum은 항상 더 빠르거나 경로가 항상 매끄러운 방법은 아닙니다."
+    },
+    "probability": {
+      "seed": 42,
+      "normal_parameters": [
+        {
+          "mean": 0.0,
+          "variance": 1.0,
+          "standard_deviation": 1.0
+        },
+        {
+          "mean": 2.0,
+          "variance": 0.5,
+          "standard_deviation": 0.7071067811865476
+        }
+      ],
+      "bernoulli_probabilities": {
+        "p_0.3": [
+          0.7,
+          0.3
+        ],
+        "p_0.7": [
+          0.30000000000000004,
+          0.7
+        ]
+      },
+      "bernoulli_expected_ones_in_10": [
+        3,
+        7
+      ],
+      "regression_example": {
+        "observed": [
+          1,
+          2,
+          3
+        ],
+        "predicted": [
+          0,
+          3,
+          1
+        ],
+        "residuals": [
+          1,
+          -1,
+          2
+        ],
+        "squared_errors": [
+          1,
+          1,
+          4
+        ],
+        "mse": 2.0,
+        "fixed_variance": 1
+      },
+      "softmax": {
+        "equal_scores": [
+          2,
+          2
+        ],
+        "equal_percentages": [
+          50,
+          50
+        ],
+        "input": [
+          1,
+          2,
+          3
+        ],
+        "probabilities": [
+          0.09003057317038046,
+          0.24472847105479764,
+          0.6652409557748218
+        ],
+        "sum": 0.9999999999999999,
+        "sum_error": 1.1102230246251565e-16,
+        "large_logits_sum_error": 1.1102230246251565e-16
+      },
+      "mle_identity_errors": {
+        "normal_nll_vs_mse": 0.0,
+        "bernoulli_nll_vs_bce": 0.0,
+        "categorical_nll_vs_ce": 0.0
+      },
+      "checks": {
+        "softmax_sum_within_1e_6": true,
+        "large_logits_softmax_finite_and_normalized": true,
+        "bernoulli_pmf_normalized": true,
+        "normal_mle_identity": true,
+        "bernoulli_mle_identity": true,
+        "categorical_mle_identity": true
+      }
+    }
+  }
+}

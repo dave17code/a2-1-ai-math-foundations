@@ -1,0 +1,42 @@
+{
+  "integer_difference": {
+    "x": 3,
+    "h": 1,
+    "left_x": 2,
+    "right_x": 4,
+    "left_height": 4,
+    "right_height": 16,
+    "derivative": 6.0
+  },
+  "integer_gradient": {
+    "point": [
+      1,
+      2
+    ],
+    "vector": [
+      2.0,
+      4.0
+    ],
+    "tip": [
+      3.0,
+      6.0
+    ],
+    "tangent": [
+      -2,
+      1
+    ],
+    "dot_product": 0.0
+  },
+  "numerical_derivative": 6.000000000039306,
+  "analytic_derivative": 6,
+  "derivative_absolute_error": 3.930633596382904e-11,
+  "derivative_tolerance": 0.0001,
+  "gradient_tangent_max_abs_cosine": 0.0,
+  "checks": {
+    "central_difference_within_1e_4": true,
+    "gradient_perpendicular_to_contour": true
+  },
+  "figures": [
+    "03_gradient_field.png"
+  ]
+}

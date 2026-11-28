@@ -1,0 +1,199 @@
+{
+  "checks": {
+    "gd_circle_radius_under_0_1": true,
+    "gd_matches_closed_form": true,
+    "lr_0_5_reaches_origin": true,
+    "lr_1_0_oscillates": true,
+    "lr_1_1_diverges": true,
+    "lr_2_triples_distance_each_step": true,
+    "momentum_ellipse_lower_final_loss": true,
+    "momentum_ellipse_radius_under_0_1": true,
+    "beta_zero_matches_gd": true
+  },
+  "learning_rates": {
+    "0.1": {
+      "final_point": [
+        0.057646075230342354,
+        0.057646075230342354
+      ],
+      "final_radius": 0.0815238614083299,
+      "final_loss": 0.006646139978924581,
+      "first_entry_step": 20,
+      "sustained_step": 20,
+      "within_radius": true,
+      "multiplier": 0.8,
+      "first_step_point": [
+        4.0,
+        4.0
+      ]
+    },
+    "0.5": {
+      "final_point": [
+        0.0,
+        0.0
+      ],
+      "final_radius": 0.0,
+      "final_loss": 0.0,
+      "first_entry_step": 1,
+      "sustained_step": 1,
+      "within_radius": true,
+      "multiplier": 0.0,
+      "first_step_point": [
+        0.0,
+        0.0
+      ],
+      "reaches_origin_in_one_step": true
+    },
+    "1.0": {
+      "final_point": [
+        5.0,
+        5.0
+      ],
+      "final_radius": 7.0710678118654755,
+      "final_loss": 50.0,
+      "first_entry_step": null,
+      "sustained_step": null,
+      "within_radius": false,
+      "multiplier": -1.0,
+      "first_step_point": [
+        -5.0,
+        -5.0
+      ],
+      "alternates_without_decay": true
+    },
+    "2.0": {
+      "final_point": [
+        17433922005.0,
+        17433922005.0
+      ],
+      "final_radius": 24655288944.82574,
+      "final_loss": 6.078832729528465e+20,
+      "first_entry_step": null,
+      "sustained_step": null,
+      "within_radius": false,
+      "multiplier": -3.0,
+      "first_step_point": [
+        -15.0,
+        -15.0
+      ],
+      "first_three_points": [
+        [
+          5.0,
+          5.0
+        ],
+        [
+          -15.0,
+          -15.0
+        ],
+        [
+          45.0,
+          45.0
+        ]
+      ],
+      "triples_each_step": true
+    },
+    "1.1": {
+      "final_point": [
+        191.68799962237426,
+        191.68799962237426
+      ],
+      "final_radius": 271.0877688101304,
+      "final_loss": 73488.57839845472,
+      "first_entry_step": null,
+      "sustained_step": null,
+      "within_radius": false,
+      "multiplier": -1.2000000000000002,
+      "first_step_point": [
+        -6.0,
+        -6.0
+      ]
+    }
+  },
+  "circle": {
+    "lr": 0.1,
+    "beta": 0.9,
+    "steps": 100,
+    "initial_point": [
+      5.0,
+      5.0
+    ],
+    "first_step": {
+      "start": [
+        5.0,
+        5.0
+      ],
+      "gradient": [
+        10.0,
+        10.0
+      ],
+      "move": [
+        -1.0,
+        -1.0
+      ],
+      "end": [
+        4.0,
+        4.0
+      ],
+      "loss_before": 50.0,
+      "loss_after": 32.0
+    },
+    "gd": {
+      "final_point": [
+        1.0185179881672439e-09,
+        1.0185179881672439e-09
+      ],
+      "final_radius": 1.4404019523870759e-09,
+      "final_loss": 2.0747577844404998e-18,
+      "first_entry_step": 20,
+      "sustained_step": 20,
+      "within_radius": true
+    },
+    "momentum": {
+      "final_point": [
+        -0.01425705560591328,
+        -0.01425705560591328
+      ],
+      "final_radius": 0.020162521397389926,
+      "final_loss": 0.0004065272691002066,
+      "first_entry_step": 10,
+      "sustained_step": 77,
+      "within_radius": true
+    }
+  },
+  "ellipse": {
+    "lr": 0.099,
+    "beta": 0.9,
+    "steps": 100,
+    "initial_point": [
+      5.0,
+      5.0
+    ],
+    "gd": {
+      "final_point": [
+        1.3073950392393041e-09,
+        0.6630977794737734
+      ],
+      "final_radius": 0.6630977794737734,
+      "final_loss": 4.396986651430489,
+      "first_entry_step": null,
+      "sustained_step": null,
+      "within_radius": false
+    },
+    "momentum": {
+      "final_point": [
+        -0.008699604602187898,
+        0.010255280206658335
+      ],
+      "final_radius": 0.013448192902821073,
+      "final_loss": 0.001127390841405191,
+      "first_entry_step": 65,
+      "sustained_step": 82,
+      "within_radius": true
+    },
+    "final_loss_reduction_factor": 3900.144022768574
+  },
+  "beta_zero_matches_gd": true,
+  "gd_circle_stability": "0 < lr < 1; lr=1 oscillates; lr>1 diverges",
+  "gd_ellipse_stability": "0 < lr < 0.1",
+  "interpretation": "원형 함수에서는 GD가 안정적으로 더 빨리 수렴합니다. 타원형 함수의 동일 lr=0.099, 100회 조건에서는 Momentum의 최종 오차가 작습니다. Momentum은 항상 더 빠르거나 경로가 항상 매끄러운 방법은 아닙니다."
+}

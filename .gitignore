@@ -1,0 +1,8 @@
+# 가상환경과 실행 캐시만 제외합니다. 결과물은 제출 증거로 포함합니다.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,89 @@
+{
+  "seed": 42,
+  "normal_parameters": [
+    {
+      "mean": 0.0,
+      "variance": 1.0,
+      "standard_deviation": 1.0
+    },
+    {
+      "mean": 2.0,
+      "variance": 0.5,
+      "standard_deviation": 0.7071067811865476
+    }
+  ],
+  "bernoulli_probabilities": {
+    "p_0.3": [
+      0.7,
+      0.3
+    ],
+    "p_0.7": [
+      0.30000000000000004,
+      0.7
+    ]
+  },
+  "bernoulli_expected_ones_in_10": [
+    3,
+    7
+  ],
+  "regression_example": {
+    "observed": [
+      1,
+      2,
+      3
+    ],
+    "predicted": [
+      0,
+      3,
+      1
+    ],
+    "residuals": [
+      1,
+      -1,
+      2
+    ],
+    "squared_errors": [
+      1,
+      1,
+      4
+    ],
+    "mse": 2.0,
+    "fixed_variance": 1
+  },
+  "softmax": {
+    "equal_scores": [
+      2,
+      2
+    ],
+    "equal_percentages": [
+      50,
+      50
+    ],
+    "input": [
+      1,
+      2,
+      3
+    ],
+    "probabilities": [
+      0.09003057317038046,
+      0.24472847105479764,
+      0.6652409557748218
+    ],
+    "sum": 0.9999999999999999,
+    "sum_error": 1.1102230246251565e-16,
+    "large_logits_sum_error": 1.1102230246251565e-16
+  },
+  "mle_identity_errors": {
+    "normal_nll_vs_mse": 0.0,
+    "bernoulli_nll_vs_bce": 0.0,
+    "categorical_nll_vs_ce": 0.0
+  },
+  "checks": {
+    "softmax_sum_within_1e_6": true,
+    "large_logits_softmax_finite_and_normalized": true,
+    "bernoulli_pmf_normalized": true,
+    "normal_mle_identity": true,
+    "bernoulli_mle_identity": true,
+    "categorical_mle_identity": true
+  }
+}

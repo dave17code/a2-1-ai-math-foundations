@@ -1,0 +1,320 @@
+{
+  "transformations": {
+    "rotation_90": {
+      "matrix": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "point_index": 25,
+      "before": [
+        0.0,
+        1.0
+      ],
+      "after": [
+        -1.0,
+        0.0
+      ],
+      "determinant": 1.0,
+      "area_ratio": 1.0,
+      "relative_error": 0.0,
+      "within_one_percent": true
+    },
+    "scaling": {
+      "matrix": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.5
+        ]
+      ],
+      "point_index": 0,
+      "before": [
+        1.0,
+        0.0
+      ],
+      "after": [
+        2.0,
+        0.0
+      ],
+      "determinant": 1.0,
+      "area_ratio": 1.0,
+      "relative_error": 0.0,
+      "within_one_percent": true
+    },
+    "shear": {
+      "matrix": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "point_index": 25,
+      "before": [
+        0.0,
+        1.0
+      ],
+      "after": [
+        1.0,
+        1.0
+      ],
+      "determinant": 1.0,
+      "area_ratio": 1.0000000000000027,
+      "relative_error": 2.6645352591003757e-15,
+      "within_one_percent": true
+    },
+    "rotation": {
+      "matrix": [
+        [
+          0.7071067811865476,
+          -0.7071067811865475
+        ],
+        [
+          0.7071067811865475,
+          0.7071067811865476
+        ]
+      ],
+      "point_index": 25,
+      "before": [
+        0.0,
+        1.0
+      ],
+      "after": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "determinant": 1.0,
+      "area_ratio": 0.9999999999999999,
+      "relative_error": 1.1102230246251565e-16,
+      "within_one_percent": true
+    },
+    "scaling_top": {
+      "matrix": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.5
+        ]
+      ],
+      "point_index": 25,
+      "before": [
+        0.0,
+        1.0
+      ],
+      "after": [
+        0.0,
+        0.5
+      ],
+      "determinant": 1.0,
+      "area_ratio": 1.0,
+      "relative_error": 0.0,
+      "within_one_percent": true
+    },
+    "shear_0_8": {
+      "matrix": [
+        [
+          1.0,
+          0.8
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "point_index": 25,
+      "before": [
+        0.0,
+        1.0
+      ],
+      "after": [
+        0.8,
+        1.0
+      ],
+      "determinant": 1.0,
+      "area_ratio": 0.999999999999997,
+      "relative_error": 2.9976021664879227e-15,
+      "within_one_percent": true
+    }
+  },
+  "power_iteration_integer": {
+    "matrix": [
+      [
+        2.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.5
+      ]
+    ],
+    "vector": [
+      1,
+      0
+    ],
+    "transformed": [
+      2.0,
+      0.0
+    ],
+    "eigenvalue": 2.0
+  },
+  "svd_integer": {
+    "image": [
+      [
+        8,
+        0
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "rank_1": [
+      [
+        8.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "rank_2": [
+      [
+        8.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.0
+      ]
+    ]
+  },
+  "power_iteration": {
+    "matrix": [
+      [
+        4.0,
+        1.0
+      ],
+      [
+        1.0,
+        3.0
+      ]
+    ],
+    "eigenvalue": 4.618033988749895,
+    "eigenvector": [
+      0.8506508082738572,
+      0.5257311122456358
+    ],
+    "iterations": 32,
+    "reference_eigenvalue": 4.618033988749895,
+    "reference_eigenvector": [
+      0.8506508083520399,
+      0.5257311121191335
+    ],
+    "relative_error": 0.0,
+    "residual_norm": 3.3253118157308667e-10,
+    "within_five_percent": true
+  },
+  "svd": {
+    "image_shape": [
+      256,
+      256
+    ],
+    "original_scalars": 65536,
+    "max_rank": 256,
+    "factor_dtype": "float64",
+    "original_float64_bytes": 524288,
+    "public_api_compact_factors": true,
+    "reconstructions": {
+      "10": {
+        "k": 10,
+        "mse": 0.005060775912005969,
+        "max_absolute_error": 0.5901454238907388,
+        "stored_scalars": 5130,
+        "scalar_ratio": 0.078277587890625,
+        "factor_bytes": 41040
+      },
+      "50": {
+        "k": 50,
+        "mse": 0.000676670421385279,
+        "max_absolute_error": 0.2724579367400801,
+        "stored_scalars": 25650,
+        "scalar_ratio": 0.391387939453125,
+        "factor_bytes": 205200
+      },
+      "100": {
+        "k": 100,
+        "mse": 0.00012709692942068027,
+        "max_absolute_error": 0.13410409630881326,
+        "stored_scalars": 51300,
+        "scalar_ratio": 0.78277587890625,
+        "factor_bytes": 410400
+      }
+    }
+  },
+  "svd_reference": {
+    "image_shape": [
+      64,
+      64
+    ],
+    "original_scalars": 4096,
+    "max_rank": 64,
+    "factor_dtype": "float64",
+    "original_float64_bytes": 32768,
+    "public_api_compact_factors": true,
+    "reconstructions": {
+      "10": {
+        "k": 10,
+        "mse": 0.002188587615671384,
+        "max_absolute_error": 0.31191278119738114,
+        "stored_scalars": 1290,
+        "scalar_ratio": 0.31494140625,
+        "factor_bytes": 10320
+      },
+      "50": {
+        "k": 50,
+        "mse": 1.4769019427929641e-06,
+        "max_absolute_error": 0.008549182503862385,
+        "stored_scalars": 6450,
+        "scalar_ratio": 1.57470703125,
+        "factor_bytes": 51600
+      },
+      "64": {
+        "k": 64,
+        "mse": 1.4863885618778365e-30,
+        "max_absolute_error": 4.773959005888173e-15,
+        "stored_scalars": 8256,
+        "scalar_ratio": 2.015625,
+        "factor_bytes": 66048
+      }
+    }
+  },
+  "checks": {
+    "rotation_area_within_one_percent": true,
+    "scaling_area_within_one_percent": true,
+    "shear_area_within_one_percent": true,
+    "power_iteration_within_five_percent": true,
+    "svd_mse_decreases_with_k": true,
+    "svd_reference_full_rank_restores": true,
+    "svd_public_api_owns_compact_memory": true
+  },
+  "figures": [
+    "01_matrix_transforms.png",
+    "02_svd_compression.png"
+  ]
+}

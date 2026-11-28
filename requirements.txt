@@ -1,0 +1,7 @@
+# 권장 환경: Python 3.12. Python 3.8~3.10은 해당 버전용 wheel을 사용합니다.
+# 수학 계산 / 시각화
+numpy==1.24.4; python_version < "3.11"
+matplotlib==3.7.5; python_version < "3.11"
+numpy==2.3.5; python_version >= "3.11"
+matplotlib==3.10.8; python_version >= "3.11"
+# VS Code에서 셀을 직접 실행할 때만 ipykernel을 추가로 설치합니다 (README 참고).
