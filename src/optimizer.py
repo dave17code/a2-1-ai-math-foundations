@@ -211,8 +211,17 @@ def plot_learning_rates(output_path):
     return results
 
 
+def _format_loss(value):
+    """손실 크기에 맞춰 읽기 쉬운 형식으로 포맷합니다."""
+    if value == 0:
+        return "0"
+    if value < 1e-3 or value >= 1e4:
+        return f"{value:.2e}"
+    return f"{value:.4f}"
+
+
 def plot_comparison(gd_path, momentum_path, lr, y_weight, output_path, beta=None):
-    """동일 초기점·반복 횟수의 두 경로와 손실을 한 Figure에 비교합니다.
+    """동일 초기점·반복 횟수의 두 경로와 손실을 3패널(GD | Momentum | Loss)로 비교합니다.
 
     경로는 초기점을 포함한 shape=(steps+1,2) 배열이어야 합니다.
     lr, y_weight, beta에는 경로 생성에 사용한 값을 전달합니다.
@@ -229,30 +238,53 @@ def plot_comparison(gd_path, momentum_path, lr, y_weight, output_path, beta=None
         raise ValueError("공정한 비교를 위해 두 경로의 초기점이 같아야 합니다.")
     if beta is not None and (not np.isfinite(beta) or not 0 <= beta < 1):
         raise ValueError("beta는 0 이상 1 미만이어야 합니다.")
-    fig, axes = plt.subplots(1, 2, figsize=(13, 5.6), constrained_layout=True)
+
+    fig, axes = plt.subplots(
+        1, 3, figsize=(16.5, 6.0),
+        gridspec_kw={"width_ratios": [1.0, 1.0, 1.15]},
+        constrained_layout=False,
+    )
     limit = max(6.0, float(np.max(np.abs([gd_path, momentum_path]))) * 1.1)
-    draw_contours(axes[0], limit, y_weight)
-    for label, path, color in (("Vanilla GD", gd_path, "#2563eb"),
-                               ("Momentum", momentum_path, "#ea580c")):
-        axes[0].plot(path[:, 0], path[:, 1], "o--", color=color,
-                     markersize=2.8, linewidth=1.1, alpha=0.85, label=label)
-        axes[0].scatter(*path[-1], color=color, marker="X", s=65, zorder=5)
+    steps_count = len(gd_path) - 1
+    configs = (
+        (axes[0], "Vanilla GD", gd_path, "#2563eb"),
+        (axes[1], "Momentum", momentum_path, "#ea580c"),
+    )
+
+    for ax, label, path, color in configs:
+        draw_contours(ax, limit, y_weight)
         loss = quadratic(path, y_weight)
-        axes[1].semilogy(np.arange(len(path)), np.maximum(loss, 1e-30),
-                         color=color, linewidth=2, label=label)
-    axes[0].scatter(*gd_path[0], c="#0f172a", marker="s", s=60, zorder=5,
-                    label=f"Start ({gd_path[0, 0]:g}, {gd_path[0, 1]:g})")
-    axes[0].set_title("Trajectories on contours")
-    axes[0].legend(fontsize=9)
-    axes[1].set(xlabel="Update step", ylabel="Loss (log scale)",
+        ax.plot(path[:, 0], path[:, 1], "o--", color=color,
+                markersize=2.6, linewidth=1.15, alpha=0.78, label=f"{label} path",
+                zorder=4)
+        ax.scatter(*path[0], c="#0f172a", marker="s", s=62, zorder=6,
+                   label=f"Start ({path[0, 0]:g}, {path[0, 1]:g})")
+        ax.scatter(*path[-1], c=color, edgecolors="white", linewidths=1.0,
+                   marker="X", s=105, zorder=7,
+                   label=f"End (step {steps_count})")
+        ax.set_title(f"{label}\nfinal loss = {_format_loss(float(loss[-1]))}",
+                     fontsize=12)
+        ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.14), ncol=2, fontsize=8.5, frameon=False)
+
+        axes[2].semilogy(np.arange(len(path)), np.maximum(loss, 1e-30),
+                         color=color, linewidth=2.0,
+                         label=f"{label} ({_format_loss(float(loss[-1]))})")
+        axes[2].scatter(steps_count, max(float(loss[-1]), 1e-30),
+                        color=color, edgecolors="white", linewidths=0.8,
+                        s=55, zorder=5)
+
+    axes[1].set_ylabel("")
+    axes[2].set(xlabel="Update step", ylabel="Loss (log scale)",
                 title="Loss at each recorded step")
-    axes[1].grid(True, which="major", alpha=0.25)
-    axes[1].legend()
+    axes[2].grid(True, which="major", alpha=0.25)
+    axes[2].legend(fontsize=9, framealpha=0.92)
+
     expression = "x² + y²" if y_weight == 1 else f"x² + {y_weight:g}y²"
     beta_label = f" | beta = {beta:g}" if beta is not None else ""
     fig.suptitle(f"f(x, y) = {expression} | lr = {lr:g}{beta_label}"
-                 f" | {len(gd_path) - 1} updates",
-                 fontsize=16)
+                 f" | {steps_count} updates",
+                 fontsize=15, y=0.98)
+    fig.subplots_adjust(left=0.05, right=0.98, top=0.84, bottom=0.18, wspace=0.22)
     save_figure(fig, output_path)
 
 
